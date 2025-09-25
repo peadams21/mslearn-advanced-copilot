@@ -56,6 +56,56 @@ During this step we will be using an agent (workspace) to write the project docu
 
 Finally, verify the new endpoint is working by trying it out by going to the `/docs` endpoint and confirming that the endpoint shows up.
 
+## 🚀 How to Run This Project
+
+This project is a FastAPI-based Python web application that provides a Travel Weather API.
+
+### Prerequisites
+
+- Python 3.10 (recommended, see [devcontainer.json](devcontainer.json))
+- All dependencies listed in [requirements.txt](requirements.txt)
+
+### Running in GitHub Codespaces
+
+1. Open the repository in GitHub Codespaces.
+2. The dev container will automatically install dependencies and start the server.
+3. Access the API at `http://localhost:8000` (or use the "Application" port preview).
+4. Visit `/docs` for interactive API documentation.
+
+### Running Locally
+
+1. Clone the repository:
+    ```sh
+    git clone https://github.com/MicrosoftDocs/mslearn-advanced-copilot.git
+    cd mslearn-advanced-copilot
+    ```
+2. Create a virtual environment and activate it:
+    ```sh
+    python3 -m venv venv
+    source venv/bin/activate
+    ```
+3. Install dependencies:
+    ```sh
+    pip install -r requirements.txt
+    ```
+4. Start the FastAPI server:
+    ```sh
+    uvicorn main:app --reload
+    ```
+5. Open your browser and go to `http://localhost:8000/docs` to view the API documentation.
+
+### Running Tests
+
+To run the test suite using pytest:
+```sh
+pytest
+```
+
+### Notes
+
+- The API endpoints are documented in `/docs`.
+- The weather data is loaded from [weather.json](weather.json).
+- For more details on endpoints, see the OpenAPI schema at [static/openapi.json](static/openapi.json).
 
 🚀 Congratulations, through the exercise, you haven't only used copilot to generate code but also done it in an interactive and fun way! You can use GitHub Copilot to not only generate code, but write documentation, test your applications and more.
 
